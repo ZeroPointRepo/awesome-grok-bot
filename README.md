@@ -271,6 +271,7 @@ xAI runs an [official plugin marketplace](https://github.com/xai-org/plugin-mark
 
 ### Grok Bot guides and tutorials
 
+- [GBotRanked](https://gbotranked.com) by [bugatsinho](https://x.com/bugatsinho) — independent index of public Grok Bot templates and plugins with Safety and Quality scores, a share-link checker, a REST API and a read-only MCP server. **[guide]**
 - [grok-bot-info](https://github.com/Uncle-Gizmo/grok-bot-info) by [Uncle-Gizmo](https://github.com/Uncle-Gizmo) — public notes on what Grok Bot is for, safe example workflows, and how it fits alongside Grok Build and Grok Heavy. **[guide]**
 - [grok-bot-intro-v2](https://github.com/520xiaomumu/grok-bot-intro-v2) by [520xiaomumu](https://github.com/520xiaomumu) — 12-chapter Chinese-language autoplay intro deck. **[guide]**
 <!-- catalog:end -->
