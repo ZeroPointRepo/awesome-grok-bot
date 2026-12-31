@@ -271,6 +271,7 @@ xAI runs an [official plugin marketplace](https://github.com/xai-org/plugin-mark
 
 ### Grok Bot guides and tutorials
 
+- [Buyer Question to Shot List](https://github.com/Fablo-Ads/fablo-marketplace/tree/main/grok-bot) by [Fablo](https://github.com/Fablo-Ads) — Grok Bot prompt and example for turning a buyer question into a single verifiable product shot. **[guide]**
 - [grok-bot-info](https://github.com/Uncle-Gizmo/grok-bot-info) by [Uncle-Gizmo](https://github.com/Uncle-Gizmo) — public notes on what Grok Bot is for, safe example workflows, and how it fits alongside Grok Build and Grok Heavy. **[guide]**
 - [grok-bot-intro-v2](https://github.com/520xiaomumu/grok-bot-intro-v2) by [520xiaomumu](https://github.com/520xiaomumu) — 12-chapter Chinese-language autoplay intro deck. **[guide]**
 <!-- catalog:end -->
